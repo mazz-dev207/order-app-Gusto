@@ -1,0 +1,374 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #f7f5f0;
+  color: #252a31;
+}
+#login {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100svh;
+  padding: 20px;
+}
+.login-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 500px;
+  background-color: #fffefc;
+  padding: 30px 15px;
+  border-radius: 16px;
+  gap: 10px;
+}
+.togglebtns {
+  width: 450px;
+  background-color: #e3e1dd;
+  border-radius: 99px;
+  padding: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.togglebtns button {
+  all: unset;
+  color: #858b95;
+  padding: 12px 0;
+  font-family: "Inter", sans-serif;
+  flex: 1;
+  cursor: pointer;
+  text-align: center;
+  border-radius: 99px;
+  transition: all 0.3s ease;
+}
+.togglebtns button.selected {
+  background-color: #d93622;
+  color: #fffefc;
+  cursor: pointer;
+}
+.togglebtns button:hover {
+  background-color: #d93622;
+  color: #fffefc;
+}
+.logo {
+  width: 350px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 10px;
+  gap: 5px;
+}
+.header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.leave {
+  text-decoration: none;
+  align-self: start;
+  justify-self: center;
+  flex: 1;
+}
+.logo img {
+  width: 60px;
+  object-fit: cover;
+}
+.logo h2 {
+  font-family: "Playfair Display", serif;
+  font-weight: bolder;
+  font-size: 30px;
+  color: #172333;
+}
+.logo p {
+  color: #858b95;
+  text-align: center;
+  font-size: 15px;
+}
+.loginputs {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+  width: 100%;
+  gap: 20px;
+  padding: 20px;
+}
+.loginputs h4 {
+  font-weight: bold;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.loginform-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+.loginput-container {
+  border: 1px solid #e3e1dd;
+  padding: 15px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  border-radius: 12px;
+  gap: 10px;
+}
+.loginput-container input {
+  width: 100%;
+  border: none;
+  cursor: pointer;
+  height: 100%;
+  outline: none;
+}
+.fa-eye {
+  cursor: pointer;
+}
+.login-options {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+.login-options a {
+  color: #d93622;
+  font-size: 14px;
+  text-decoration: none;
+}
+.checkbox-login {
+  display: flex;
+}
+.checkbox-login p {
+  padding: 8px;
+  color: #858b95;
+  font-size: 14px;
+  font-weight: bolder;
+}
+.checkbox-login input {
+  cursor: pointer;
+  width: 18px;
+  height: 18px;
+  align-self: center;
+  border-radius: 15px;
+}
+.loginputs button {
+  width: 100%;
+  padding: 15px 10px;
+  background-color: #d93622;
+  color: #fffefc;
+  cursor: pointer;
+  border: none;
+  font-size: 15px;
+  font-family: "Inter", sans-serif;
+  border-radius: 15px;
+}
+.separator {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #ccc; /* Culoarea textului (gri deschis, ca în imagine) */
+  font-family: sans-serif;
+  font-size: 14px;
+  font-weight: bold;
+  width: 100%;
+  padding: 0 20px;
+}
+.separator::before,
+.separator::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid gray; /* Grosimea și culoarea liniei */
+}
+
+/* Adaugă puțin spațiu (găuri) în stânga și în dreapta cuvântului "OR" */
+.separator::before {
+  margin-right: 15px;
+}
+
+.separator::after {
+  margin-left: 15px;
+}
+.auto-login {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  justify-content: space-around;
+  padding: 10px;
+  gap: 5px;
+}
+.option-log {
+  display: flex;
+  justify-content: center;
+  border: 1px solid gray;
+  width: 50%;
+  padding: 10px;
+  border-radius: 15px;
+  cursor: pointer;
+}
+.nocont {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  font-size: 14px;
+  padding: 10px;
+  color: #858b95;
+}
+.nocont a {
+  color: #d93622;
+  font-size: 12px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.register-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 500px;
+  background-color: #fffefc;
+  border-radius: 16px;
+  gap: 10px;
+  padding: 25px 10px;
+}
+.registerinputs {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+  width: 100%;
+  gap: 10px;
+  padding: 20px;
+}
+.registerinput-container {
+  border: 1px solid #e3e1dd;
+  padding: 15px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  border-radius: 12px;
+  gap: 10px;
+}
+
+.registerinput-container input {
+  width: 100%;
+  border: none;
+  cursor: pointer;
+  height: 100%;
+  outline: none;
+}
+.loginput-container:hover,
+.registerinput-container:hover {
+  border-color: #d93622;
+}
+.loginput-container:focus-within,
+.registerinput-container:focus-within {
+  border-color: #d93622;
+  box-shadow: 0 0 0 3px rgba(217, 54, 34, 0.1);
+}
+.fa-eye {
+  cursor: pointer;
+}
+.registerinputs-options {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+.registerinputs-options a {
+  color: #d93622;
+  font-size: 14px;
+  text-decoration: none;
+}
+.checkbox-register {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+.checkbox-register p {
+  padding: 8px;
+  color: #858b95;
+  font-size: 12px;
+  font-weight: bolder;
+}
+.checkbox-register a {
+  color: #d93622;
+  text-decoration: none;
+}
+.checkbox-register input {
+  cursor: pointer;
+  width: 18px;
+  height: 18px;
+  align-self: center;
+  border-radius: 15px;
+}
+.checkbox-register input:hover {
+  border-color: #d93622;
+}
+.registerinputs button {
+  width: 100%;
+  padding: 15px 10px;
+  background-color: #d93622;
+  color: #fffefc;
+  cursor: pointer;
+  border: none;
+  font-size: 15px;
+  font-family: "Inter", sans-serif;
+  border-radius: 15px;
+}
+.yescont {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  font-size: 14px;
+  padding: 10px;
+  color: #858b95;
+  align-items: center;
+}
+.yescont a {
+  color: #d93622;
+  font-size: 12px;
+  text-decoration: none;
+  font-weight: bold;
+}
+@keyframes tremurat {
+  0% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-6px);
+  }
+  75% {
+    transform: translateX(6px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+.wrong-details {
+  background-color: #ffe6e6;
+  border: 2px solid #cc0000;
+  box-shadow: inset 0px 0px 10px rgba(204, 0, 0, 0.5);
+  animation: tremurat 0.2s ease-in-out 2;
+}
+.message-order {
+  align-self: center;
+  padding: 12px 16px;
+
+  border-radius: 8px;
+  width: 100%;
+  font-weight: 600; /* Face textul puțin mai gros ca să iasă în evidență */
+  text-align: center; /* Aliază textul pe centru */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); /* O umbră normală, foarte discretă sub card */
+  backdrop-filter: blur(5px);
+}
+.message-order p {
+  text-align: center;
+  font-size: 15px;
+}

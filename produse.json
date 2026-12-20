@@ -1,0 +1,85 @@
+[
+  {
+    "id": 101,
+
+    "nume": "Pizza Margherita",
+
+    "categorie": "pizza",
+
+    "pret": 34.0,
+
+    "descriere": "Sos de roșii, mozzarella, busuioc proaspăt și ulei de măsline extravirgin.",
+
+    "imagine": "images/margherita.avif"
+  },
+
+  {
+    "id": 102,
+
+    "nume": "Pizza Diavola",
+
+    "categorie": "pizza",
+
+    "pret": 38.0,
+
+    "descriere": "Sos de roșii, mozzarella, salam picant, ardei iute și oregano.",
+
+    "imagine": "images/diavola.avif"
+  },
+
+  {
+    "id": 201,
+
+    "nume": "Paste Carbonara",
+
+    "categorie": "pasta",
+
+    "pret": 36.0,
+
+    "descriere": "Paste, guanciale, ou, parmezan și piper negru.",
+
+    "imagine": "images/carbonara.avif"
+  },
+
+  {
+    "id": 202,
+
+    "nume": "Paste Arrabbiata",
+
+    "categorie": "pasta",
+
+    "pret": 32.5,
+
+    "descriere": "Paste, sos de roșii picant, usturoi, ardei iute și pătrunjel.",
+
+    "imagine": "images/arrabiata.avif"
+  },
+
+  {
+    "id": 301,
+
+    "nume": "Salată Caesar",
+
+    "categorie": "salad",
+
+    "pret": 30.0,
+
+    "descriere": "Salată romaine, piept de pui, crutoane, parmezan și dressing Caesar.",
+
+    "imagine": "images/ceaser.avif"
+  },
+
+  {
+    "id": 401,
+
+    "nume": "Limonadă",
+
+    "categorie": "drinks",
+
+    "pret": 16.0,
+
+    "descriere": "Limonadă naturală cu lămâie, mentă și miere.",
+
+    "imagine": "images/limo.avif"
+  }
+]

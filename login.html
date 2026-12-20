@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Autentificare</title>
+    <script
+      src="https://kit.fontawesome.com/a5e49939ca.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="styleslogin.css" />
+  </head>
+  <body>
+    <section id="login">
+      <div class="login-container">
+        <a href="index.html" class="leave"
+          ><i class="fa-solid fa-arrow-left"></i
+        ></a>
+
+        <div class="togglebtns">
+          <button>Autentificare</button>
+          <button>Creează cont</button>
+        </div>
+
+        <div class="logo">
+          <img src="images/icon.png" alt="logoforwelcome" />
+          <h2>Bine ai revenit!</h2>
+          <p>
+            Conectează-te la contul tău pentru a comanda preparatele preferate
+          </p>
+        </div>
+        <form action="get" class="loginputs">
+          <div class="loginform-container">
+            <h4>Email</h4>
+            <div class="loginput-container">
+              <i class="fa-regular fa-envelope"></i>
+              <input type="email" required placeholder="exemplu@.com" />
+            </div>
+          </div>
+          <div class="loginform-container">
+            <h4>Parolă</h4>
+            <div class="loginput-container">
+              <i class="fa-solid fa-lock"></i>
+              <input type="password" required placeholder="Introdu parola" />
+              <i class="fa-regular fa-eye"></i>
+            </div>
+          </div>
+          <div class="login-options">
+            <div class="checkbox-login">
+              <input type="checkbox" />
+              <p>Ține-mă minte</p>
+            </div>
+            <a href="#">Ai uitat parola?</a>
+          </div>
+          <button>Autentificare <i class="fa-solid fa-arrow-right"></i></button>
+        </form>
+        <div class="separator">Sau</div>
+        <div class="auto-login">
+          <div class="option-log">
+            <i class="fa-brands fa-google"></i>
+          </div>
+          <div class="option-log">
+            <i class="fa-brands fa-apple"></i>
+          </div>
+        </div>
+        <div class="nocont">
+          <p>Nu ai cont?</p>
+          <a href=".register-container">Înregistrează-te</a>
+        </div>
+      </div>
+      <div class="register-container">
+        <a href="index.html" class="leave"
+          ><i class="fa-solid fa-arrow-left"></i
+        ></a>
+        <div class="togglebtns selected">
+          <button>Autentificare</button>
+          <button>Creează cont</button>
+        </div>
+        <div class="logo">
+          <img src="images/icon.png" alt="logoforwelcome" />
+          <h2>Creează-ți contul</h2>
+          <p>
+            Completează formularul de mai jos pentru a te înregistra și a te
+            bucura de toate beneficiile
+          </p>
+        </div>
+        <form action="get" class="registerinputs">
+          <h4>Nume complet</h4>
+          <div class="registerinput-container">
+            <i class="fa-regular fa-user"></i>
+            <input type="name" required placeholder="Ex: Popescu Darius" />
+          </div>
+          <h4>Email</h4>
+          <div class="registerinput-container">
+            <i class="fa-regular fa-envelope"></i>
+            <input type="email" required placeholder="exemplu@.com" />
+          </div>
+          <h4>Parolă</h4>
+          <div class="registerinput-container">
+            <i class="fa-solid fa-lock"></i>
+            <input
+              type="password"
+              required
+              minlength="6"
+              maxlength="256"
+              placeholder="Minim 6 caractere"
+            />
+            <i class="fa-regular fa-eye"></i>
+          </div>
+          <h4>Confirmă parola</h4>
+          <div class="registerinput-container">
+            <i class="fa-solid fa-lock"></i>
+            <input
+              type="password"
+              required
+              minlength="6"
+              maxlength="256"
+              placeholder="Reintrodu parola"
+            />
+            <i class="fa-regular fa-eye"></i>
+          </div>
+          <div class="checkbox-register">
+            <input type="checkbox" required />
+            <p>
+              Sunt de acord cu <a href="#">Termenii și condițiile </a>și
+              <a href="#">Politica de confidențialitate</a>.
+            </p>
+          </div>
+          <button>Creează cont <i class="fa-solid fa-arrow-right"></i></button>
+        </form>
+        <div class="separator">Sau</div>
+        <div class="auto-login">
+          <div class="option-log">
+            <i class="fa-brands fa-google"></i>
+          </div>
+          <div class="option-log">
+            <i class="fa-brands fa-apple"></i>
+          </div>
+        </div>
+        <div class="yescont">
+          <p>Ai deja cont?</p>
+          <a href=".login-container">Autentifică-te</a>
+        </div>
+      </div>
+    </section>
+    <script src="scriptlogin.js"></script>
+  </body>
+</html>

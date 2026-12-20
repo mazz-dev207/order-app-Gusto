@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Comandă de la Restaurantul Gusto! Preparate proaspete și gust autentic: pizza, paste și salate. Livrare rapidă în 30-50 minute, oriunde în Brașov."
+    />
+    <title>Restaurantul Gusto</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="shortcut icon" href="images/icon.png" type="images/icon" />
+    <script
+      src="https://kit.fontawesome.com/a5e49939ca.js"
+      crossorigin="anonymous"
+      defer
+    ></script>
+  </head>
+  <body>
+    <header>
+      <div class="navbar">
+        <div class="logo"><img src="images/logo.avif" alt="logo" /></div>
+        <div class="search">
+          <i class="fa-solid fa-magnifying-glass"></i
+          ><input
+            type="search"
+            placeholder="Cauta preparate, ingrediente sau categorii"
+          />
+        </div>
+        <ul class="nav-options">
+          <li>
+            <a href="#"><i class="fa-solid fa-utensils"></i> Despre Noi</a>
+          </li>
+          <li>
+            <a href="login.html">
+              <i class="fa-solid fa-circle-user"></i>
+              Contul Meu</a
+            >
+          </li>
+          <li class="special">
+            <a href="#" class="cart-button" aria-label="Deschide comanda">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+          </li>
+        </ul>
+        <button><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </header>
+    <main>
+      <section id="food">
+        <div class="text">
+          <div class="descriere">
+            <h1>Meniu</h1>
+            <h2>Preparate proastpete, gust autentic, oriunde in Brașov!</h2>
+            <div class="categories">
+              <button class="category selected">Toate</button>
+              <button class="category" data-category="pizza">Pizza</button>
+              <button class="category" data-category="pasta">Paste</button>
+              <button class="category" data-category="salad">Salate</button>
+              <button class="category" data-category="drinks">Băuturi</button>
+            </div>
+          </div>
+          <img src="images/mancarebile.avif" alt="moto" />
+        </div>
+        <div class="products">
+          <div class="cards"></div>
+        </div>
+      </section>
+      <section id="order">
+        <div class="details">
+          <div class="text-details">
+            <h2>Comanda ta</h2>
+            <div class="icon">
+              <i class="fa-solid fa-trash"></i>Goleste cosul
+            </div>
+          </div>
+          <div class="options"></div>
+          <div class="cod">
+            <div class="text-cod">
+              <i class="fa-solid fa-percent"></i>
+              <h5>Cod de reducere</h5>
+            </div>
+            <input type="text" id="cod-reducere" />
+            <button>Adauga</button>
+          </div>
+          <div class="subtotal">
+            <div class="details-order">
+              <p>Subtotal</p>
+              <p>Reducere</p>
+              <p>Livrare</p>
+            </div>
+            <div class="total-cost">
+              <div class="part-cost"></div>
+              <div class="part-cost">
+                <p class="cost-reducere">-5,00</p>
+                <p class="cost-reducere">lei</p>
+              </div>
+              <div class="part-cost">
+                <p class="cost">12,00</p>
+                <p>lei</p>
+              </div>
+            </div>
+          </div>
+          <div class="total">
+            <h4>Total</h4>
+            <div class="number"></div>
+          </div>
+          <div class="order-btn">
+            <button>Finalizeaza Comanda</button>
+          </div>
+          <div class="advantages">
+            <div class="detail">
+              <i class="fa-solid fa-motorcycle"></i>
+              <p>Livrare in 30-50 min</p>
+            </div>
+            <div class="detail-leaf">
+              <i class="fa-solid fa-leaf"></i>
+              <p class="leaf">Ingrediente proastepete</p>
+            </div>
+            <div class="detail">
+              <i class="fa-solid fa-shield-heart"></i>
+              <p>Plata sigura online</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="f-details">
+        <div class="f-logo">
+          <p>
+            Mancare buna, ingrediente proastpete si livrare rapida, direct la
+            tine acasa
+          </p>
+        </div>
+        <div class="navigation-links">
+          <h4>Linkuri rapide</h4>
+          <a href="#">Acasa</a>
+          <a href="#">Meniu</a>
+          <a href="#">Comanda</a>
+          <a href="#">Despre noi</a>
+        </div>
+        <div class="contact">
+          <h4>Contact</h4>
+          <div class="contact-details">
+            <i class="fa-solid fa-location-dot"></i>
+            <p>Str. Principala nr. 123, Brasov, Romania</p>
+          </div>
+          <div class="contact-details">
+            <i class="fa-solid fa-phone"><a href="tel:+40721123456"></a></i>
+            <a href="tel:+40721123456">+40 721 123 456</a>
+          </div>
+          <div class="contact-details">
+            <i class="fa-solid fa-envelope"
+              ><a href="mailto:mazzcomputers@gmail.com"></a
+            ></i>
+            <a href="mailto:mazzcomputers@gmail.com">mazzcomputers@gmail.com</a>
+          </div>
+        </div>
+        <div class="follow">
+          <h4>Urmareste-ne</h4>
+          <div class="socials">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-tiktok"></i>
+          </div>
+          <div class="message">
+            <i id="leaf2" class="fa-solid fa-leaf"></i>
+            <p>Impreuna pentru un Brasov mai verde!</p>
+          </div>
+        </div>
+      </div>
+      <div class="rights">
+        <p>&copy;2026 Gusto. Toate drepturile rezervate</p>
+        <div class="right-links">
+          <a href="#">Termeni si conditii</a>
+          <a href="#">Politica de confidentialitate</a>
+          <a href="#">Cookie-uri</a>
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
